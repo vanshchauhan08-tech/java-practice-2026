@@ -1,4 +1,7 @@
-### IntelliJ IDEA ###
+.idea/
+production/
+*.class
+*.iml### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
